@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a; /* Warna latar belakang gelap (slate-900) */
+  color: #f8fafc;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+.dashboard-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.glass-card {
+  background: rgba(30, 41, 59, 0.7); /* Transparan gelap */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.glass-card.kritis {
+  background: rgba(220, 38, 38, 0.2); /* Merah transparan saat bahaya */
+  border: 1px solid rgba(239, 68, 68, 0.5);
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.4);
+}
+
+.status-text {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.kritis-text { color: #ef4444; }
+.aman-text { color: #10b981; }
