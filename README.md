@@ -152,3 +152,8 @@ Menerima array sekuens 6 jam pasien dengan 70 fitur per langkah waktu dan mengem
 
 - Proyek ini dikembangkan sebagai **purwarupa (*prototype*) penelitian tugas akhir / skripsi** untuk mendemonstrasikan implementasi model *deep learning* (TCN) dalam sistem pendukung keputusan klinis (*Clinical Decision Support System*).
 - Sistem ini **bukan** perangkat medis berlisensi dan tidak ditujukan untuk menggantikan evaluasi maupun diagnosis langsung oleh tenaga medis profesional di ruang perawatan intensif.
+
+## Cara Menjalankan Kode 🚀
+1. *Clone* repository ini ke komputer lokal Anda:
+   ```bash
+   git clone [https://github.com/IGOR100125/Early-Warning-System-SEPSIS.git](https://github.com/IGOR100125/Early-Warning-System-SEPSIS.git)
